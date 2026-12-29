@@ -20,12 +20,13 @@
 | [FPGA Cryptography (2026)](https://github.com/farizanai/fpga-cryptographic-accelerator-attack-and-multi-layer-detection) | Reverse-engineers a simple cipher on an FPGA, shows how a hidden hardware Trojan can leak its key, and tests ways to detect it |
 
 ## Signal Processing and AI 
-|---|---|
+
 | Repository | What it does |
 |---|---|
 
 | [phonotrack (Undergrad)](https://github.com/farizanai/phonotrack-bp-and-hr-monitor) | Estimates heart rate and blood pressure from heart sounds |
 | [meena-prenatal-monitoring (Undergrad)](https://github.com/farizanai/meena-prenatal-monitoring) | Concept for a prenatal health monitoring app |
+
 
 ## Computer vision
 
