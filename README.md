@@ -9,7 +9,8 @@
 | [gram-gi-segmentation (2023)](https://github.com/farizanai/gram-gi-segmentation) | Outlines the stomach and bowels in MRI with 75% fewer parameters than U-Net. IEEE R10-HTC 2023 |
 
 ## Electronic Design Automation
-| [fpga-ppa-optimization](https://github.com/farizanai/fpga-ppa-optimization) | Tests how much LLMs can improve FPGA designs beyond Vivado |
+| Repository | What it does |
+| [fpga-ppa-optimization (2026)](https://github.com/farizanai/fpga-ppa-optimization) | Tests how much LLMs can improve FPGA designs beyond Vivado |
 
 ## Hardware Security
 
