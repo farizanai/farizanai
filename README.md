@@ -20,7 +20,7 @@
 | [FPGA Cryptography (2026)](https://github.com/farizanai/fpga-cryptographic-accelerator-attack-and-multi-layer-detection) | Reverse-engineers a simple cipher on an FPGA, shows how a hidden hardware Trojan can leak its key, and tests ways to detect it |
 
 ## Signal Processing and AI 
-
+|---|---|
 | Repository | What it does |
 |---|---|
 
