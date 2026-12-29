@@ -3,7 +3,7 @@
 | Repository | What it does |
 |---|---|
 | [resplin (2026)](https://github.com/farizanai/resplin) | Makes large language models smaller and more energy-efficient without retraining or fine-tuning |
-| [conv-gru (2025)](https://github.com/farizanai/convgru-lightweight-but-better-performing-prandial-recommendation-network) | A 19.8K-parameter network for insulin and carbohydrate recommendations with significant RMSE improvement. IEEE EMBC 2026 |
+| [conv-gru (2025)](https://github.com/farizanai/convgru-lightweight-but-better-performing-prandial-recommendation-network) | An 80 kB network for insulin and carbohydrate recommendations with significant RMSE improvement. IEEE EMBC 2026 |
 | [gram-gi-segmentation (2023)](https://github.com/farizanai/gram-gi-segmentation) | Outlines the stomach and bowels in MRI with 75% fewer parameters than U-Net. IEEE R10-HTC 2023 |
 
 ## Electronic Design Automation
