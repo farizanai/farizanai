@@ -10,6 +10,7 @@
 
 ## Electronic Design Automation
 | Repository | What it does |
+|---|---|
 | [fpga-ppa-optimization (2026)](https://github.com/farizanai/fpga-ppa-optimization) | Tests how much LLMs can improve FPGA designs beyond Vivado |
 
 ## Hardware Security
