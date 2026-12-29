@@ -43,4 +43,4 @@
 | Repository | What it does |
 |---|---|
 | [ieee-39-bus-study (Undergrad)](https://github.com/farizanai/investigating-the-effect-of-hvdc-connection-and-large-industrial-loads-on-ieee-39-bus-network) | Load flow and fault study of the IEEE 39-bus power network |
-| [building-electrical-design](https://github.com/farizanai/building-electrical-design) | Electrical design of a 16-storey building in AutoCAD |
+| [building-electrical-design (Undergrad)](https://github.com/farizanai/building-electrical-design) | Electrical design of a 16-storey building in AutoCAD |
