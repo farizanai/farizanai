@@ -23,10 +23,8 @@
 
 | Repository | What it does |
 |---|---|
-
 | [phonotrack (Undergrad)](https://github.com/farizanai/phonotrack-bp-and-hr-monitor) | Estimates heart rate and blood pressure from heart sounds |
 | [meena-prenatal-monitoring (Undergrad)](https://github.com/farizanai/meena-prenatal-monitoring) | Concept for a prenatal health monitoring app |
-
 
 ## Computer vision
 
