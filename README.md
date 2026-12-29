@@ -1,5 +1,3 @@
-# Fariza Siddiqua
-
 ## Efficient AI
 
 | Repository | What it does |
